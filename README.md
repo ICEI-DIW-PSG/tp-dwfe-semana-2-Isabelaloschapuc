@@ -2,13 +2,14 @@
 
 ## Informações Gerais
 
-Nome:
-Matricula:
+Nome: Isabela Loscha Rajão Silva
+Matricula:915156
 
 ## Tela de inspeção com navegador
-
+![Teste Network](images/network.png.png)
 `<Coloque aqui o print da tela de inspeção do seu navegador>`
-
+## Tela do index 
+![Tela do index](images/index.png)
 
 
 ## Orientações sobre Linguagem MarkDown
